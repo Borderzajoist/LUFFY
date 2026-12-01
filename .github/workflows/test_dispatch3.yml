@@ -1,0 +1,14 @@
+name: Dispatch Test 3
+on:
+  workflow_dispatch:
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out dev
+        uses: actions/checkout@v4
+        with:
+          ref: dev
+          fetch-depth: 1
+      - name: Apply TODO list changes
+        run: echo hello
