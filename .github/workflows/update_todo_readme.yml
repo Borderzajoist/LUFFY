@@ -79,7 +79,7 @@ jobs:
 
           assert removed == len(REMOVALS), f"removed {removed}, expected {len(REMOVALS)}"
           assert renamed == len(RENAMES), f"renamed {renamed}, expected {len(RENAMES)}"
-          assert len(items) == 240, f"final items {len(items)}, expected 240"
+          assert len(items) == 215, f"final items {len(items)}, expected 215"
           keys = [(path, line) for path, line, _ in items]
           assert len(keys) == len(set(keys)), "duplicate TODO locations"
           items.sort(key=lambda item: (item[0], item[1]))
